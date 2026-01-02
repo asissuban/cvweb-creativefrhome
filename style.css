@@ -1,0 +1,156 @@
+html {
+  font-family: "Poppins", sans-serif;
+  color: #222220;
+}
+
+nav .nav-logo {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+nav .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+nav .nav-link a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn-while {
+  background-color: transparent;
+  color: #222220;
+  border: 1px solid #282826;
+  cursor: pointer;
+  padding: 12px 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+  border-bottom: 1px solid #c3c3c3;
+}
+
+#hero {
+  display: flex;
+  align-items: center;
+}
+
+#hero .hero-left {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 71%;
+  padding: 0 32px;
+}
+
+#hero .hero-right {
+  width: 29%;
+  padding-top: 5px;
+  padding-right: 32px;
+}
+
+#hero .hero-right img {
+  width: 100%;
+}
+
+#hero .hero-right-buttom {
+  background-color: #222220;
+  padding: 32px 32px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* #hero .hero-right-buttom .projects {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+} */
+
+.projects .project-taglines {
+  display: flex;
+  flex-direction: column;
+  line-height: 150%;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.projects .project-taglines span {
+  color: #fff;
+}
+
+#hero .tagline {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 125%;
+}
+
+#hero .tagline span {
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+  background-color: #5462ff;
+  padding: 4px 24px;
+  border-radius: 100px;
+}
+
+#hero .description {
+  font-size: 16px;
+  width: 70%;
+  line-height: 150%;
+  text-align: justify;
+  margin: 12px 0;
+}
+
+#hero .description span {
+  color: #5462ff;
+  font-weight: 600;
+}
+
+#hero .nav-project {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+
+#hero .nav-project a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #888888;
+  padding: 10px 0;
+}
+
+#hero .hero-left .hero-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.btn-orange {
+  background-color: #fd481d;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  padding: 12px 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn-yellow {
+  background-color: #fed301;
+  border: none;
+  cursor: pointer;
+  padding: 12px 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
