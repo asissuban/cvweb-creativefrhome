@@ -14,3 +14,6 @@ Step by Step:
 9. Buatlah CSS Reset (copi kodenya melalui link berikut: https://meyerweb.com/eric/tools/css/reset/ dan masukan ke file reset.css)
 10. Hubungkan reset.css dengan index.html
 11. Kita Buat Navbar
+
+
+NB: Belum Responsif
